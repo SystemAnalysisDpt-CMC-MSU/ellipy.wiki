@@ -13,7 +13,7 @@
 * [How to Use Static Type Checking in Python 3.6](https://medium.com/@ageitgey/learn-how-to-use-static-type-checking-in-python-3-6-in-10-minutes-12c86d72677b)
 * [Modules: tutorial](https://docs.python.org/3/tutorial/modules.html)
 * [Modules in Python: some short notes in Russian](https://pythonworld.ru/osnovy/rabota-s-modulyami-sozdanie-podklyuchenie-instrukciyami-import-i-from.html)
-* [Programming in Python: Part V - Modules](https://www.ibm.com/developerworks/ru/library/l-python_part_5/index.html)
+* [Programming in Python: Part V - Modules (in Russian)](https://www.ibm.com/developerworks/ru/library/l-python_part_5/index.html)
 
 # 3. Pep8: How to write the code
 
